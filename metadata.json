@@ -1,0 +1,5 @@
+{
+  "name": "Forex Pip & Lot Size Calculator",
+  "description": "A precise trading utility to calculate position sizes, risk amounts, and pip values for various currency pairs.",
+  "requestFramePermissions": []
+}
